@@ -24,6 +24,7 @@ import {
   generateFollowUpRecommendations,
   getScoreCategory,
 } from '../utils/storageAndLinks';
+import kombelIllustration from '../assets/images/ilustrasi_kombel_guru_1796393048071.jpg';
 
 interface ResultsDashboardProps {
   profile: TeacherProfile;
@@ -506,7 +507,7 @@ export const ResultsDashboard: React.FC<ResultsDashboardProps> = ({
         <div className="lg:col-span-4 bg-slate-50 border-b lg:border-b-0 lg:border-r border-slate-200 min-h-[220px]">
           {!kombelImgError ? (
             <img
-              src="/src/assets/images/ilustrasi_kombel_guru_1796393048071.jpg"
+              src={kombelIllustration}
               alt="Ilustrasi guru SD berdiskusi bersama di Komunitas Belajar sekolah"
               referrerPolicy="no-referrer"
               onError={() => setKombelImgError(true)}

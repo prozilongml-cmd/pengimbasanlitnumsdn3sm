@@ -11,6 +11,7 @@ import {
 } from 'lucide-react';
 import { SectionId, TeacherProfile, TestAttempt } from '../types/learning';
 import { buildDirectLink, copyTextToClipboard } from '../utils/storageAndLinks';
+import heroIllustration from '../assets/images/hero_analisis_rapor_sd_1796393047789.jpg';
 
 interface HeroOverviewProps {
   profile: TeacherProfile;
@@ -110,7 +111,7 @@ export const HeroOverview: React.FC<HeroOverviewProps> = ({
         <div className="lg:col-span-5 rounded-xl border border-slate-200 overflow-hidden bg-white min-h-[260px]">
           {!heroImgError ? (
             <img
-              src="/src/assets/images/hero_analisis_rapor_sd_1796393047789.jpg"
+              src={heroIllustration}
               alt="Ilustrasi guru SD menganalisis data literasi, numerasi, dan Rapor Pendidikan di kelas"
               referrerPolicy="no-referrer"
               onError={() => setHeroImgError(true)}
