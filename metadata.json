@@ -1,0 +1,6 @@
+{
+  "name": "Ruang LitNum SD",
+  "description": "Media interaktif penguatan literasi dan numerasi untuk guru SD berisi panduan analisis hasil TKA dan Rapor Pendidikan, pretest, post-test berbasis tautan, serta laporan peningkatan hasil belajar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
